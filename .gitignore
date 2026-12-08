@@ -5,3 +5,5 @@ __pycache__/
 venv/
 .venv/
 anaconda_projects/db/
+Deeplearning/CNN/cifar-100-python.tar.gz
+#Deeplearning/RNN/IMDB Dataset.csv
